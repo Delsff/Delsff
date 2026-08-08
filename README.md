@@ -1,41 +1,47 @@
-👋 Hey, I'm Danyil — Frontend Developer
+👋 Hey, I'm Danyil — Full-Stack Developer
 
-> Building fast, clean, and scalable web apps.
+> Building fast, scalable, and end-to-end web applications.
 
 ---
 
 ## 🚀 About Me
 
-Frontend developer with **1.5 years** of commercial experience, specializing in modern React ecosystem.  
-I focus on clean architecture, performance, and pixel-perfect UI.
+Full-Stack developer with **1.5+ years** of commercial experience, specializing in modern **React** frontend and **Node.js / Express** backend architectures.  
+I design and implement complete web solutions — from responsive, pixel-perfect user interfaces to secure RESTful APIs and database integrations.
 
-- 📬 Open to **freelance projects** and **remote work**
+- 📬 Open to **freelance projects**, **contract work**, and **remote full-time roles**
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Core:**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+**Frontend Core & State:**  
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-
-**Styling:**  
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-
-**State & Data:**  
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
 ![Zustand](https://img.shields.io/badge/Zustand-000000?style=flat-square&logo=react&logoColor=white)
 ![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
 
-**Other:**  
-![i18n](https://img.shields.io/badge/i18n-26A69A?style=flat-square&logo=googletranslate&logoColor=white)
-![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
+**Backend & Databases:**  
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat-square&logo=postman&logoColor=white)
+
+**Styling & UI:**  
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Tools & Infrastructure:**  
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
+![i18n](https://img.shields.io/badge/i18n-26A69A?style=flat-square&logo=googletranslate&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
 
 ## 📬 Contact Me
 
