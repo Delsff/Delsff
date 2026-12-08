@@ -8,8 +8,6 @@
 
 Full-Stack Developer building production-ready web applications with React, TypeScript & Node.js
 
----
-
 I design and implement complete web solutions — from responsive, pixel-perfect user interfaces to secure RESTful APIs and database integrations.
 
 ---
