@@ -6,10 +6,8 @@
 
 ## 🚀 About Me
 
-Full-Stack developer with **1.5+ years** of commercial experience, specializing in modern **React** frontend and **Node.js / Express** backend architectures.  
+Full-Stack Developer building production-ready web applications with React, TypeScript & Node.js
 I design and implement complete web solutions — from responsive, pixel-perfect user interfaces to secure RESTful APIs and database integrations.
-
-- 📬 Open to **freelance projects**, **contract work**, and **remote full-time roles**
 
 ---
 
