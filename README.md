@@ -17,7 +17,6 @@ I design and implement complete web solutions — from responsive, pixel-perfect
 **Frontend Core & State:**  
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
 ![Zustand](https://img.shields.io/badge/Zustand-000000?style=flat-square&logo=react&logoColor=white)
 ![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
 
@@ -42,9 +41,20 @@ I design and implement complete web solutions — from responsive, pixel-perfect
 
 ---
 
+## 📁 Featured Projects
+
+- **[Roast & Bean](https://roastbean.netlify.app/)**: coffee store with a product catalog and cart. *React, Vite, Tailwind, Zustand, Express, TypeScript*
+- **[TaskFlow](https://taskflow16.netlify.app/)**: fullstack task manager with user accounts and JWT authentication. *Node.js, Express, MongoDB Atlas, Mongoose*
+- **[TOTC — Online Learning Platform](https://eduplatformonline.netlify.app/)**: A modern, responsive e-learning platform *React, Vite, Tailwind, TypeScript*
+- **[YourBank — Modern Banking Web Application](https://banking-company12.netlify.app/)**: A sleek, responsive, and modern banking platform. *React, Vite, Tailwind, TypeScript
+
+🌐 **[Portfolio website](https://portfolio165.netlify.app/)**: personal site built with React, Tailwind and Framer Motion.
+
+---
+
 ## 📬 Contact Me
 
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Delsfp)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:delsft77@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)]()
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio165.netlify.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Delsff)
