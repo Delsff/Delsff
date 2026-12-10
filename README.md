@@ -43,10 +43,10 @@ I design and implement complete web solutions — from responsive, pixel-perfect
 
 ## 📁 Featured Projects
 
-- **[Roast & Bean](https://roastbean.netlify.app/)**: coffee store with a product catalog and cart. *React, Tailwind, Zustand, Express, TypeScript, postgreSQL*
+- **[Roast & Bean](https://roastbean.netlify.app/)**: coffee store with a product catalog and cart. *React, Tailwind, Zustand, Express, TypeScript, PostgreSQL*
 - **[TaskFlow](https://taskflow16.netlify.app/)**: fullstack task manager with user accounts and JWT authentication. *Node.js, Express, MongoDB Atlas, Mongoose*
-- **[TOTC — Online Learning Platform](https://eduplatformonline.netlify.app/)**: A modern, responsive e-learning platform *React, Vite, Tailwind, TypeScript*
-- **[YourBank — Modern Banking Web Application](https://banking-company12.netlify.app/)**: A sleek, responsive, and modern banking platform. *React, Vite, Tailwind, TypeScript
+- **[TOTC — Online Learning Platform](https://eduplatformonline.netlify.app/)**: A modern, responsive e-learning platform *React, Tailwind, TypeScript*
+- **[YourBank — Modern Banking Web Application](https://banking-company12.netlify.app/)**: A sleek, responsive, and modern banking platform. *React, Tailwind, TypeScript
 
 🌐 **[Portfolio website](https://portfolio165.netlify.app/)**: personal site built with React, Tailwind and Framer Motion.
 
