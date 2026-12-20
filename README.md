@@ -48,7 +48,7 @@ I design and implement complete web solutions — from responsive, pixel-perfect
 - **[TOTC — Online Learning Platform](https://eduplatformonline.netlify.app/)**: A modern, responsive e-learning platform *React, Tailwind, TypeScript*
 - **[YourBank — Modern Banking Web Application](https://banking-company12.netlify.app/)**: A sleek, responsive, and modern banking platform. *React, Tailwind, TypeScript*
 
-🌐 **[Portfolio website](https://portfolio165.netlify.app/)**: personal site built with React, Tailwind and Framer Motion.
+<!-- 🌐 **[Portfolio website](https://portfolio165.netlify.app/)**: personal site built with React, Tailwind and Framer Motion. -->
 
 ---
 
